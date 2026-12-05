@@ -1,0 +1,8 @@
+# design-phase repo: no code committed yet
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.idea/
+.vscode/
+.DS_Store
